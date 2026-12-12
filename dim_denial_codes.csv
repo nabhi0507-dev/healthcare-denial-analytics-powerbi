@@ -1,0 +1,11 @@
+carc_code,rarc_code,denial_description,denial_category,is_preventable,base_overturn_probability
+PAID,N/A,Paid / Contractual Allowance Only,Contractual,False,0.0
+CO-45,N381,Charge exceeds fee schedule/maximum allowable,Contractual,False,0.04
+CO-97,M15,Payment adjusted because benefit is included in another service (NCCI Bundling),Coding/Bundling,True,0.68
+CO-4,N519,Procedure code inconsistent with modifier used or required modifier missing,Coding/Modifier,True,0.74
+CO-16,M127,Claim/service lacks information or has submission/billing error,Missing Info,True,0.79
+CO-18,N522,Exact duplicate claim/service,Duplicate,True,0.31
+CO-29,N30,The time limit for filing has expired,Timely Filing,True,0.22
+CO-50,N115,Non-covered service; not deemed a medical necessity by payer,Medical Necessity,True,0.46
+CO-197,N362,Precertification/authorization/notification absent,Authorization,True,0.52
+CO-22,N479,Care may be covered by another payer per Coordination of Benefits,COB,True,0.64

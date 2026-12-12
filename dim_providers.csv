@@ -1,0 +1,121 @@
+provider_id,npi_masked,provider_name,specialty,taxonomy_code,state,network_status,coding_risk_score
+PRV-1001,165842822X,MI Cardiology Group #1,Cardiology,207RC0000X,MI,In-Network,0.161
+PRV-1002,145393865X,GA Gastroenterology Group #2,Gastroenterology,207RG0100X,GA,In-Network,0.089
+PRV-1003,183678496X,PA Radiology Group #3,Radiology,2085R0202X,PA,In-Network,0.062
+PRV-1004,197558294X,GA Emergency Group #4,Emergency Medicine,207P00000X,GA,In-Network,0.276
+PRV-1005,128803796X,TX Internal Group #5,Internal Medicine,207R00000X,TX,In-Network,0.097
+PRV-1006,116202258X,TX Internal Group #6,Internal Medicine,207R00000X,TX,In-Network,0.153
+PRV-1007,198225315X,PA Internal Group #7,Internal Medicine,207R00000X,PA,In-Network,0.018
+PRV-1008,186989724X,PA Dermatology Group #8,Dermatology,207N00000X,PA,In-Network,0.257
+PRV-1009,175174203X,NY Emergency Group #9,Emergency Medicine,207P00000X,NY,In-Network,0.119
+PRV-1010,180635601X,PA Radiology Group #10,Radiology,2085R0202X,PA,In-Network,0.128
+PRV-1011,185899393X,FL Internal Group #11,Internal Medicine,207R00000X,FL,Out-of-Network,0.188
+PRV-1012,128786176X,GA Gastroenterology Group #12,Gastroenterology,207RG0100X,GA,In-Network,0.298
+PRV-1013,131232430X,OH General Group #13,General Surgery,208600000X,OH,In-Network,0.052
+PRV-1014,150473321X,NC Internal Group #14,Internal Medicine,207R00000X,NC,In-Network,0.413
+PRV-1015,164148094X,PA Internal Group #15,Internal Medicine,207R00000X,PA,In-Network,0.138
+PRV-1016,130153729X,IL Internal Group #16,Internal Medicine,207R00000X,IL,In-Network,0.118
+PRV-1017,192932418X,TX Orthopedic Group #17,Orthopedic Surgery,207X00000X,TX,In-Network,0.18
+PRV-1018,122790902X,FL Emergency Group #18,Emergency Medicine,207P00000X,FL,Out-of-Network,0.335
+PRV-1019,187582731X,MI Cardiology Group #19,Cardiology,207RC0000X,MI,In-Network,0.439
+PRV-1020,187973011X,NC Orthopedic Group #20,Orthopedic Surgery,207X00000X,NC,Out-of-Network,0.107
+PRV-1021,116193956X,OH Emergency Group #21,Emergency Medicine,207P00000X,OH,In-Network,0.114
+PRV-1022,123579173X,NC Internal Group #22,Internal Medicine,207R00000X,NC,In-Network,0.177
+PRV-1023,199323229X,PA Orthopedic Group #23,Orthopedic Surgery,207X00000X,PA,In-Network,0.124
+PRV-1024,191638280X,NY Cardiology Group #24,Cardiology,207RC0000X,NY,In-Network,0.362
+PRV-1025,184380340X,TX Cardiology Group #25,Cardiology,207RC0000X,TX,In-Network,0.073
+PRV-1026,166761259X,TX General Group #26,General Surgery,208600000X,TX,In-Network,0.403
+PRV-1027,113266402X,MI Internal Group #27,Internal Medicine,207R00000X,MI,In-Network,0.124
+PRV-1028,157044083X,NY Emergency Group #28,Emergency Medicine,207P00000X,NY,In-Network,0.399
+PRV-1029,134899065X,GA Emergency Group #29,Emergency Medicine,207P00000X,GA,In-Network,0.092
+PRV-1030,168436437X,CA Internal Group #30,Internal Medicine,207R00000X,CA,In-Network,0.266
+PRV-1031,174910615X,FL Emergency Group #31,Emergency Medicine,207P00000X,FL,In-Network,0.21
+PRV-1032,197994960X,TX Internal Group #32,Internal Medicine,207R00000X,TX,Out-of-Network,0.423
+PRV-1033,124072989X,IL Internal Group #33,Internal Medicine,207R00000X,IL,Out-of-Network,0.311
+PRV-1034,190235127X,TX Gastroenterology Group #34,Gastroenterology,207RG0100X,TX,Out-of-Network,0.116
+PRV-1035,181370810X,NC Gastroenterology Group #35,Gastroenterology,207RG0100X,NC,In-Network,0.18
+PRV-1036,193976173X,TX General Group #36,General Surgery,208600000X,TX,In-Network,0.37
+PRV-1037,119944790X,TX Orthopedic Group #37,Orthopedic Surgery,207X00000X,TX,Out-of-Network,0.135
+PRV-1038,189908991X,CA Internal Group #38,Internal Medicine,207R00000X,CA,In-Network,0.068
+PRV-1039,191447632X,CA Radiology Group #39,Radiology,2085R0202X,CA,Out-of-Network,0.218
+PRV-1040,178841329X,OH Cardiology Group #40,Cardiology,207RC0000X,OH,Out-of-Network,0.112
+PRV-1041,163505232X,GA Internal Group #41,Internal Medicine,207R00000X,GA,Out-of-Network,0.235
+PRV-1042,190218637X,IL Cardiology Group #42,Cardiology,207RC0000X,IL,In-Network,0.046
+PRV-1043,154599847X,TX Internal Group #43,Internal Medicine,207R00000X,TX,In-Network,0.106
+PRV-1044,158730049X,TX Dermatology Group #44,Dermatology,207N00000X,TX,Out-of-Network,0.124
+PRV-1045,146413676X,FL Orthopedic Group #45,Orthopedic Surgery,207X00000X,FL,In-Network,0.293
+PRV-1046,143877350X,CA Radiology Group #46,Radiology,2085R0202X,CA,In-Network,0.299
+PRV-1047,171658869X,IL Orthopedic Group #47,Orthopedic Surgery,207X00000X,IL,In-Network,0.022
+PRV-1048,196131989X,MI Emergency Group #48,Emergency Medicine,207P00000X,MI,Out-of-Network,0.386
+PRV-1049,176374125X,OH Emergency Group #49,Emergency Medicine,207P00000X,OH,In-Network,0.276
+PRV-1050,177225603X,GA Internal Group #50,Internal Medicine,207R00000X,GA,In-Network,0.14
+PRV-1051,141251097X,NY Gastroenterology Group #51,Gastroenterology,207RG0100X,NY,In-Network,0.158
+PRV-1052,176268268X,GA General Group #52,General Surgery,208600000X,GA,In-Network,0.169
+PRV-1053,125985249X,NC Gastroenterology Group #53,Gastroenterology,207RG0100X,NC,Out-of-Network,0.063
+PRV-1054,188987338X,TX Dermatology Group #54,Dermatology,207N00000X,TX,In-Network,0.467
+PRV-1055,153309893X,OH Emergency Group #55,Emergency Medicine,207P00000X,OH,In-Network,0.116
+PRV-1056,144569361X,NC Gastroenterology Group #56,Gastroenterology,207RG0100X,NC,Out-of-Network,0.055
+PRV-1057,120971177X,IL Internal Group #57,Internal Medicine,207R00000X,IL,In-Network,0.165
+PRV-1058,170200291X,NY Internal Group #58,Internal Medicine,207R00000X,NY,In-Network,0.332
+PRV-1059,130080673X,CA Internal Group #59,Internal Medicine,207R00000X,CA,In-Network,0.182
+PRV-1060,184052985X,OH Orthopedic Group #60,Orthopedic Surgery,207X00000X,OH,In-Network,0.243
+PRV-1061,116238795X,OH Cardiology Group #61,Cardiology,207RC0000X,OH,In-Network,0.366
+PRV-1062,191266262X,TX Orthopedic Group #62,Orthopedic Surgery,207X00000X,TX,In-Network,0.082
+PRV-1063,165098996X,PA General Group #63,General Surgery,208600000X,PA,In-Network,0.132
+PRV-1064,157226729X,OH Orthopedic Group #64,Orthopedic Surgery,207X00000X,OH,Out-of-Network,0.096
+PRV-1065,174504149X,FL Orthopedic Group #65,Orthopedic Surgery,207X00000X,FL,Out-of-Network,0.158
+PRV-1066,161048404X,NY Emergency Group #66,Emergency Medicine,207P00000X,NY,In-Network,0.092
+PRV-1067,168771482X,NY Internal Group #67,Internal Medicine,207R00000X,NY,In-Network,0.082
+PRV-1068,180860062X,FL General Group #68,General Surgery,208600000X,FL,In-Network,0.478
+PRV-1069,167701082X,MI Internal Group #69,Internal Medicine,207R00000X,MI,In-Network,0.175
+PRV-1070,125732903X,FL Gastroenterology Group #70,Gastroenterology,207RG0100X,FL,In-Network,0.159
+PRV-1071,113138145X,FL General Group #71,General Surgery,208600000X,FL,In-Network,0.115
+PRV-1072,139063435X,NY Internal Group #72,Internal Medicine,207R00000X,NY,Out-of-Network,0.236
+PRV-1073,144780908X,GA Internal Group #73,Internal Medicine,207R00000X,GA,In-Network,0.211
+PRV-1074,147738488X,NY General Group #74,General Surgery,208600000X,NY,In-Network,0.067
+PRV-1075,192125254X,PA Radiology Group #75,Radiology,2085R0202X,PA,In-Network,0.434
+PRV-1076,156361481X,TX Radiology Group #76,Radiology,2085R0202X,TX,In-Network,0.095
+PRV-1077,145055276X,NC General Group #77,General Surgery,208600000X,NC,In-Network,0.209
+PRV-1078,163775257X,GA Internal Group #78,Internal Medicine,207R00000X,GA,In-Network,0.219
+PRV-1079,144954715X,CA Orthopedic Group #79,Orthopedic Surgery,207X00000X,CA,In-Network,0.163
+PRV-1080,199813693X,NC Internal Group #80,Internal Medicine,207R00000X,NC,In-Network,0.328
+PRV-1081,191250937X,TX Dermatology Group #81,Dermatology,207N00000X,TX,In-Network,0.469
+PRV-1082,177800621X,PA Radiology Group #82,Radiology,2085R0202X,PA,In-Network,0.164
+PRV-1083,177499583X,PA Orthopedic Group #83,Orthopedic Surgery,207X00000X,PA,In-Network,0.431
+PRV-1084,153470977X,CA Internal Group #84,Internal Medicine,207R00000X,CA,Out-of-Network,0.216
+PRV-1085,153092987X,GA Orthopedic Group #85,Orthopedic Surgery,207X00000X,GA,In-Network,0.328
+PRV-1086,192822506X,MI Orthopedic Group #86,Orthopedic Surgery,207X00000X,MI,In-Network,0.351
+PRV-1087,197182130X,FL Radiology Group #87,Radiology,2085R0202X,FL,In-Network,0.03
+PRV-1088,150381731X,GA Radiology Group #88,Radiology,2085R0202X,GA,In-Network,0.139
+PRV-1089,134694812X,MI Dermatology Group #89,Dermatology,207N00000X,MI,In-Network,0.181
+PRV-1090,171399188X,PA Cardiology Group #90,Cardiology,207RC0000X,PA,In-Network,0.215
+PRV-1091,141970599X,NY Internal Group #91,Internal Medicine,207R00000X,NY,In-Network,0.376
+PRV-1092,161207679X,TX Radiology Group #92,Radiology,2085R0202X,TX,In-Network,0.151
+PRV-1093,149787171X,CA General Group #93,General Surgery,208600000X,CA,In-Network,0.16
+PRV-1094,111270896X,TX Emergency Group #94,Emergency Medicine,207P00000X,TX,In-Network,0.098
+PRV-1095,121952314X,IL General Group #95,General Surgery,208600000X,IL,In-Network,0.451
+PRV-1096,178168486X,IL Cardiology Group #96,Cardiology,207RC0000X,IL,In-Network,0.202
+PRV-1097,181531239X,GA Emergency Group #97,Emergency Medicine,207P00000X,GA,Out-of-Network,0.268
+PRV-1098,126770274X,PA Cardiology Group #98,Cardiology,207RC0000X,PA,In-Network,0.366
+PRV-1099,160709813X,PA Internal Group #99,Internal Medicine,207R00000X,PA,In-Network,0.233
+PRV-1100,141354977X,FL Internal Group #100,Internal Medicine,207R00000X,FL,In-Network,0.067
+PRV-1101,141873646X,FL Internal Group #101,Internal Medicine,207R00000X,FL,In-Network,0.095
+PRV-1102,181240343X,FL Radiology Group #102,Radiology,2085R0202X,FL,In-Network,0.181
+PRV-1103,152955157X,NY Orthopedic Group #103,Orthopedic Surgery,207X00000X,NY,In-Network,0.09
+PRV-1104,169365444X,NC Emergency Group #104,Emergency Medicine,207P00000X,NC,In-Network,0.009
+PRV-1105,174445751X,OH Dermatology Group #105,Dermatology,207N00000X,OH,Out-of-Network,0.142
+PRV-1106,195518073X,NC Orthopedic Group #106,Orthopedic Surgery,207X00000X,NC,Out-of-Network,0.128
+PRV-1107,146905710X,TX Cardiology Group #107,Cardiology,207RC0000X,TX,In-Network,0.221
+PRV-1108,162673683X,NC General Group #108,General Surgery,208600000X,NC,In-Network,0.3
+PRV-1109,134755666X,NY Orthopedic Group #109,Orthopedic Surgery,207X00000X,NY,In-Network,0.198
+PRV-1110,115703394X,TX Internal Group #110,Internal Medicine,207R00000X,TX,In-Network,0.202
+PRV-1111,196654442X,NC Orthopedic Group #111,Orthopedic Surgery,207X00000X,NC,In-Network,0.098
+PRV-1112,121415376X,NY Internal Group #112,Internal Medicine,207R00000X,NY,In-Network,0.047
+PRV-1113,186176890X,OH Gastroenterology Group #113,Gastroenterology,207RG0100X,OH,In-Network,0.01
+PRV-1114,123283692X,NC General Group #114,General Surgery,208600000X,NC,In-Network,0.211
+PRV-1115,199817241X,NY Radiology Group #115,Radiology,2085R0202X,NY,In-Network,0.267
+PRV-1116,133567809X,FL Dermatology Group #116,Dermatology,207N00000X,FL,Out-of-Network,0.175
+PRV-1117,165182836X,PA General Group #117,General Surgery,208600000X,PA,In-Network,0.177
+PRV-1118,112721864X,FL Internal Group #118,Internal Medicine,207R00000X,FL,In-Network,0.183
+PRV-1119,164278856X,PA Dermatology Group #119,Dermatology,207N00000X,PA,In-Network,0.143
+PRV-1120,143458471X,CA Emergency Group #120,Emergency Medicine,207P00000X,CA,In-Network,0.252
